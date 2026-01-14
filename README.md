@@ -264,5 +264,3 @@ Główna konfiguracja znajduje się w `src/main/resources/application.yml`:
 - **Password**: postgres
 
 ## Autor
-
-Projekt stworzony jako zadanie rekrutacyjne.
