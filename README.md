@@ -262,5 +262,3 @@ Główna konfiguracja znajduje się w `src/main/resources/application.yml`:
 - **URL bazy**: `jdbc:postgresql://localhost:5432/pollme`
 - **Username**: postgres
 - **Password**: postgres
-
-## Autor
